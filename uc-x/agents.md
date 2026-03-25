@@ -12,7 +12,7 @@ context: >
   [FILL IN: What information is the agent allowed to use? State exclusions explicitly.]
 
 enforcement:
-  - "[FILL IN: Specific testable rule 1]"
+  - "Single-source attribution enforced: every claim or data point must cite exactly one specific source document without cross-document blending."
   - "[FILL IN: Specific testable rule 2]"
   - "[FILL IN: Specific testable rule 3]"
   - "[FILL IN: Refusal condition — when should the system refuse rather than guess?]"

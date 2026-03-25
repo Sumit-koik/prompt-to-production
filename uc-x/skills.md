@@ -3,11 +3,11 @@
 # Delete these comments before committing.
 
 skills:
-  - name: [skill_name]
-    description: [One sentence — what does this skill do?]
-    input: [What does it receive? Type and format.]
-    output: [What does it return? Type and format.]
-    error_handling: [What does it do when input is invalid or ambiguous?]
+  - name: enforce_single_source_attribution
+    description: Validates that each data point or claim maps to exactly one source document.
+    input: string (claim), list (sources)
+    output: boolean (true if claim comes strictly from one source document)
+    error_handling: Flag claim with NEEDS_REVIEW if it blends multiple sources.
 
   - name: [second_skill_name]
     description: [One sentence]

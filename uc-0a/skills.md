@@ -3,11 +3,11 @@
 # Delete these comments before committing.
 
 skills:
-  - name: [skill_name]
-    description: [One sentence — what does this skill do?]
-    input: [What does it receive? Type and format.]
-    output: [What does it return? Type and format.]
-    error_handling: [What does it do when input is invalid or ambiguous?]
+  - name: detect_severity_triggers
+    description: Detect severity keywords (injury, child, school, hospital) to escalate priority.
+    input: string (description text)
+    output: boolean (true if severity keywords detected)
+    error_handling: Return false if input is missing or empty.
 
   - name: [second_skill_name]
     description: [One sentence]
